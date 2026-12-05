@@ -7,11 +7,11 @@
   "conviction": 3,
   "thesis": "Risk-off: BTC down >3% and F&G in fear. Fade rallies.",
   "prices": {
-    "BTC": 43200,
-    "ETH": 1312.83,
-    "BNB": 422.98,
-    "SOL": 56.21,
-    "XRP": 0.732319
+    "BTC": 43250,
+    "ETH": 1323.99,
+    "BNB": 425.15,
+    "SOL": 56.55,
+    "XRP": 0.733561
   },
   "fng": "9",
   "speakers": [
