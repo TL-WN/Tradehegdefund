@@ -1,0 +1,23 @@
+{
+  "kind": "OPENING",
+  "date": "2026-12-11",
+  "generated_by": "ci_automated",
+  "note": "Automated rule-based call (no LLM). Persona meetings run on the laptop.",
+  "decision": "SHORT",
+  "conviction": 3,
+  "thesis": "Risk-off: BTC down >3% and F&G in fear. Fade rallies.",
+  "prices": {
+    "BTC": 47340,
+    "ETH": 1463.07,
+    "BNB": 444.56,
+    "SOL": 58.69,
+    "XRP": 0.785381
+  },
+  "fng": "5",
+  "speakers": [
+    {
+      "role": "Automated Engine",
+      "view": "Risk-off: BTC down >3% and F&G in fear. Fade rallies."
+    }
+  ]
+}
