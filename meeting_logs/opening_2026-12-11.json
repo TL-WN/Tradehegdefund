@@ -3,21 +3,21 @@
   "date": "2026-12-11",
   "generated_by": "ci_automated",
   "note": "Automated rule-based call (no LLM). Persona meetings run on the laptop.",
-  "decision": "SHORT",
+  "decision": "FLAT",
   "conviction": 3,
-  "thesis": "Risk-off: BTC down >3% and F&G in fear. Fade rallies.",
+  "thesis": "Fear regime, no edge. Stay flat, preserve capital.",
   "prices": {
-    "BTC": 46588,
-    "ETH": 1441.63,
-    "BNB": 438.44,
-    "SOL": 57.48,
-    "XRP": 0.780291
+    "BTC": 46773,
+    "ETH": 1447.87,
+    "BNB": 440.68,
+    "SOL": 57.3,
+    "XRP": 0.781738
   },
   "fng": "5",
   "speakers": [
     {
       "role": "Automated Engine",
-      "view": "Risk-off: BTC down >3% and F&G in fear. Fade rallies."
+      "view": "Fear regime, no edge. Stay flat, preserve capital."
     }
   ]
 }
