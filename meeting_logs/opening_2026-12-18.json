@@ -7,13 +7,13 @@
   "conviction": 3,
   "thesis": "Fear regime, no edge. Stay flat, preserve capital.",
   "prices": {
-    "BTC": 45250,
-    "ETH": 1451.93,
-    "BNB": 438.69,
-    "SOL": 56.59,
-    "XRP": 0.770535
+    "BTC": 44583,
+    "ETH": 1429.54,
+    "BNB": 431.94,
+    "SOL": 55.27,
+    "XRP": 0.756128
   },
-  "fng": "8",
+  "fng": "10",
   "speakers": [
     {
       "role": "Automated Engine",
