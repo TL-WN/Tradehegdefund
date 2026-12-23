@@ -1,0 +1,23 @@
+{
+  "kind": "OPENING",
+  "date": "2026-12-23",
+  "generated_by": "ci_automated",
+  "note": "Automated rule-based call (no LLM). Persona meetings run on the laptop.",
+  "decision": "FLAT",
+  "conviction": 3,
+  "thesis": "Fear regime, no edge. Stay flat, preserve capital.",
+  "prices": {
+    "BTC": 47405,
+    "ETH": 1525.81,
+    "BNB": 456.41,
+    "SOL": 59.24,
+    "XRP": 0.769916
+  },
+  "fng": "10",
+  "speakers": [
+    {
+      "role": "Automated Engine",
+      "view": "Fear regime, no edge. Stay flat, preserve capital."
+    }
+  ]
+}
