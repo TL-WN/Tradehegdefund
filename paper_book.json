@@ -15,11 +15,11 @@
     "target": "64,414 (range high)",
     "opened": "2026-08-12"
   },
-  "month": "2026-12",
+  "month": "2027-01",
   "month_start_equity": 1000251.9699197824,
   "realized_mtd": 0.0,
   "max_leverage_used": 0,
-  "max_drawdown_mtd": 2.7193691622288467,
+  "max_drawdown_mtd": 2.32404481825958,
   "drawdown_halts": 0,
   "halted": false,
   "halted_at": null,
