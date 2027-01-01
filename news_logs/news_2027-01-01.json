@@ -3,20 +3,10 @@
   "date": "2027-01-01",
   "source": "offline-data-fallback",
   "requested_by": "ci_engine",
-  "count": 3,
+  "count": 1,
   "items": [
     {
       "headline": "Fear & Greed at 19 (FEAR) \u2014 crowd sentiment gauge",
-      "sentiment": "BEARISH",
-      "raw": ""
-    },
-    {
-      "headline": "BTC down 4.3% in 24h \u2014 risk-off pressure",
-      "sentiment": "BEARISH",
-      "raw": ""
-    },
-    {
-      "headline": "SOL down 3.5% in 24h \u2014 risk-off pressure",
       "sentiment": "BEARISH",
       "raw": ""
     }
