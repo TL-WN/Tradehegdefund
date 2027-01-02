@@ -1,0 +1,34 @@
+{
+  "type": "NEWS_BRIEF",
+  "date": "2027-01-02",
+  "source": "offline-data-fallback",
+  "requested_by": "ci_engine",
+  "count": 5,
+  "items": [
+    {
+      "headline": "Fear & Greed at 12 (FEAR) \u2014 crowd sentiment gauge",
+      "sentiment": "BEARISH",
+      "raw": ""
+    },
+    {
+      "headline": "BTC down 4.3% in 24h \u2014 risk-off pressure",
+      "sentiment": "BEARISH",
+      "raw": ""
+    },
+    {
+      "headline": "ETH down 3.7% in 24h \u2014 risk-off pressure",
+      "sentiment": "BEARISH",
+      "raw": ""
+    },
+    {
+      "headline": "BNB down 3.4% in 24h \u2014 risk-off pressure",
+      "sentiment": "BEARISH",
+      "raw": ""
+    },
+    {
+      "headline": "SOL down 3.8% in 24h \u2014 risk-off pressure",
+      "sentiment": "BEARISH",
+      "raw": ""
+    }
+  ]
+}
